@@ -1,0 +1,55 @@
+• Programming Languages: Python, HTML, Css, JavaScript, react, sql
+• Mobile Development: Native Android Apps using Java(very basic)
+• Data Science :( Beginner) Linear, Probability, Pandas, NumPy, Matplotlib
+• CAD & 3D Modeling: Blender, SolidWorks, AutoCAD, Fusion 360
+• Graphics Design: Adobe Illustrator, Figma, Photoshop
+• Tools & Platforms: Microsoft Excel, Word, PowerPoint, VS Code, Git.
+PROFESSIONAL EXPERIENCE
+Freelance- Upwork & Fiverr
+Experienced in working with international clients on various freelance projects including
+Python scripting, data-related tasks, and product design.
+Volunteer - Islamabad Traffic Police & Counter Terrorism Department
+VIS Office, Islamabad – Feb 2025
+? Completed a two-week volunteer program with Islamabad Traffic Police and
+Counter Terrorism Department.
+? Gained hands-on exposure to field operations, public safety protocols, and traffic
+management systems.
+? Developed a deeper understanding of discipline, coordination, and law
+enforcement practices.
+Projects:
+Automatic Fade Hair Trimmer – In Progress
+Smart Grooming Device Prototype | Jan 2025 – Present
+? Currently designing an automatic hair trimmer that performs fade cuts using a
+front-mounted distance sensor to detect head contour.
+? Features a dual-motor system: one for blade movement and another for adjusting
+blade height based on real-time sensor input.
+? Project aims to simplify self-grooming by automating precise fade transitions.
+BioScout Islamabad – AI-Powered Biodiversity Web Platform
+Tech Stack: HTML, CSS, JavaScript, Flask, Hugging Face, CSV, RAG | Aprail-2025
+? Developed a prototype web platform enabling users to upload images of flora and
+fauna for AI-driven identification and biodiversity monitoring.
+? Integrated image recognition APIs and a Retrieval-Augmented Generation (RAG)
+system to provide real-time Q&A functionality on biodiversity topics.
+? Built a custom dataset and knowledge base focused on the Islamabad and
+Margalla Hills region.
+? Project submitted as part of a 24-hour hackathon aligned with UN SDG 13
+(Climate Action) and SDG 15 (Life on Land).
+Movie Recommendation System
+Tech Stack: Python, Flask, Pandas, Scikit-learn, HTML/CSS | june-2025
+? Built a content-based movie recommender system using cosine similarity to
+suggest films based on user preferences.
+? Deployed a responsive web application with an intuitive user interface using
+Flask.
+CERTIFICATIONS & ACHIEVEMENTS
+• Hackathon Participant — Capital University (2025)
+•Corsera—Certificate of Python for Data science(2025)
+•Corsera— Certificate of Data Analytics(2025)
+•Corsera— Certificate of Full Stack web- development(2025)
+• Freelancer with 40+ successful jobs on Upwork/Fiverr
+• Completed Online Specializations in Python and Product Design
+AREAS OF INTEREST
+• Data Science & AI
+• Full Stack web development
+• Mobile Application Development
+• UI/UX and Product Design
+• CAD Engineering and Industrial Modeling
